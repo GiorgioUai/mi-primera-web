@@ -490,6 +490,23 @@ nav a:hover
     color: #336791;
 }
 
+.tech.vbnet .tech-icon {
+    color: #2563eb;
+}
+
+.tech.sqlserver .tech-icon {
+    color: #cc2927;
+}
+
+    .tech.sqlserver .tech-icon svg {
+        width: 22px;
+        height: 22px;
+    }
+
+.tech.webforms .tech-icon {
+    color: #512bd4;
+}
+
 /* ---------- Card de proyecto ---------- */
 .card-proyecto
 {

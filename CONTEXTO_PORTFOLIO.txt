@@ -1,39 +1,68 @@
 PORTFOLIO WEB - CONTEXTO ACTUAL DEL PROYECTO
+Última actualización: 25/12/2026
 
 Proyecto:
 Portfolio personal de Alejandro Ariel Giorgio.
 
 Objetivo:
-Construir un portfolio web profesional, visualmente atractivo y bien organizado, que muestre mi perfil, mis tecnologías y mis proyectos reales mientras sigo aprendiendo desarrollo.
+Presentar mi perfil profesional, formación académica,
+conocimientos técnicos y proyectos personales mediante
+un portfolio web moderno y profesional.
 
-Stack actual:
+Repositorio y entorno:
+- GitHub: https://github.com/GiorgioUai/mi-primera-web
+- Rama: main
+- Carpeta local: D:\Repos\mi-primera-web
+- Entorno de desarrollo: Visual Studio
+- Publicación: GitHub Pages
+- URL: https://giorgiouai.github.io/mi-primera-web/
+
+Stack del portfolio:
 - HTML
 - CSS
 - JavaScript
 
 Identidad y presentación:
-- Nombre visible: Alejandro Ariel Giorgio
-- Subtítulo actual: Estudiante de Ingeniería en Sistemas Informáticos
-- Frase actual: Desarrollando proyectos reales y construyendo mi camino como developer
+- Nombre: Alejandro Ariel Giorgio
+- Título: Analista de Sistemas Informáticos
+- Profesión: Desarrollador de Software
+- Actualmente estudiante de Ingeniería en Sistemas Informáticos
+- Universidad Abierta Interamericana (UAI)
+- Promedio académico: 8,875/10
+- Última materia del título intermedio aprobada: 18/12/2026
 
-Información personal/profesional mostrada:
-- Estudiante de Ingeniería en Sistemas Informáticos
-- Universidad: UAI
-- Enfoque actual: desarrollo web, aplicaciones, bases de datos y arquitectura de software
-- El portfolio muestra proyectos reales y evolución técnica paso a paso
+Experiencia profesional:
+- Desarrollador de software desde el 10/08/2026
+- Desarrollo y mantenimiento de sistemas de gestión judicial
+- ASP.NET Web Forms
+- VB.NET
+- Microsoft SQL Server
+- Análisis de requerimientos
+- Desarrollo de reportes
+- Validación de datos
+- Control de versiones TFS/TFVC
 
 Diseño actual:
-- Estilo dark inspirado en GitHub, evolucionando hacia una estética más futurista/tecnológica
-- Fondo con imagen tipo circuito/placa tecnológica
-- Header con branding visual personalizado
+- Estética oscura, futurista y tecnológica
+- Fondo con imagen de circuitos
+- Header con branding personalizado
 - Navegación centrada
-- Cards con glow azul y estética más premium
-- Responsive funcionando en mobile
+- Cards con glow azul
+- Diseño responsive
+- Versiones en español e inglés
 
 Branding:
-- Se agregó un logo propio "AAG" como imagen
-- Archivo del logo: assets/logo-aag.png
-- Fondo visual tecnológico agregado: assets/fondo-circuito.png
+- Logo propio AAG: assets/logo-aag.png
+- Fondo tecnológico: assets/fondo-circuito.png
+- Imagen Open Graph: assets/preview-portfolio.jpg
+- Resolución de imagen Open Graph: 1200 x 630 píxeles
+
+Archivos principales:
+- index.html: versión en español
+- en/index.html: versión en inglés
+- css/styles.css: estilos compartidos
+- js/script.js: comportamiento de la página
+- CONTEXTO_PORTFOLIO.txt: documentación del proyecto
 
 Secciones actuales:
 1. Sobre mí
@@ -41,51 +70,85 @@ Secciones actuales:
 3. Proyectos
 4. Contacto
 
-Tecnologías mostradas actualmente:
+Tecnologías mostradas:
 - HTML
 - CSS
 - JavaScript
 - C#
+- VB.NET
 - SQL
+- Microsoft SQL Server
 - .NET MAUI
 - ASP.NET Core
+- ASP.NET Web Forms
 - PostgreSQL
 
-Proyectos actuales en la web:
+Proyectos actuales:
+
 1. Portfolio web personal
    - Estado: En desarrollo
-   - Tecnologías: HTML, CSS, JavaScript
-   - Tiene botón "Ver sitio"
-   - URL publicada: https://giorgiouai.github.io/mi-primera-web/
+   - Tecnologías: HTML, CSS y JavaScript
+   - Diseño responsive y bilingüe
+   - Publicación mediante GitHub Pages
 
 2. ControlFichadas
    - Estado: En desarrollo
-   - Tecnologías: .NET MAUI, ASP.NET Core API, PostgreSQL, SOLID, POO
-   - Tiene video demo embebido
-   - Archivo del video: assets/videos/controlfichadas-demo.mp4
-   - Tiene etiqueta visual: "Proyecto en desarrollo"
+   - Aplicación multiplataforma
+   - Tecnologías: .NET MAUI, ASP.NET Core API,
+     PostgreSQL, SOLID y POO
+   - Video demostrativo embebido
+   - Archivo: assets/videos/controlfichadas-demo.mp4
 
-Contacto actual:
+Contacto:
 - GitHub: https://github.com/GiorgioUai
 - LinkedIn: https://www.linkedin.com/in/alejandro-ariel-giorgio/
 - Email: alfiariel@gmail.com
 - Enlace de email configurado para abrir Gmail web
 
-Decisiones tomadas:
-- No mostrar código fuente dentro del portfolio
-- No mencionar uso de IA en la presentación principal
-- Mostrar la parte técnica de los proyectos de forma breve y profesional
-- Priorizar una estética moderna, clara y sólida antes que llenar la página con demasiados elementos
+Cambios realizados el 25/12/2026:
+- Actualización del título académico y perfil profesional
+- Actualización del encabezado
+- Actualización de Sobre mí
+- Actualización de Tecnologías
+- Actualización de la presentación de Proyectos
+- Actualización del pie de página
+- Incorporación de VB.NET
+- Incorporación de Microsoft SQL Server
+- Incorporación de ASP.NET Web Forms
+- Actualización de los estilos CSS correspondientes
+- Actualización de ambas versiones del portfolio
+- Incorporación de etiquetas Open Graph
+- Creación de imagen de vista previa para redes sociales
 
-Pendientes o próximos pasos:
-- Seguir acercando el diseño general al mock visual de referencia
-- Mejorar aún más el fondo y la atmósfera tecnológica
+Decisiones tomadas:
+- Mantener una identidad visual propia mediante el logo AAG
+- Mantener consistencia entre español e inglés
+- No mostrar código fuente dentro del portfolio
+- No publicar código ni información confidencial del trabajo
+- No mencionar uso de IA en la presentación principal
+- Priorizar una estética moderna, clara y profesional
+- Mantener los proyectos y conocimientos actualizados
+
+Pendientes inmediatos:
+- Completar la verificación visual de ambas versiones
+- Realizar commit y push
+- Verificar publicación en GitHub Pages
+- Comprobar navegación entre idiomas
+- Verificar vista previa del portfolio en LinkedIn
+- Incorporar el portfolio a Destacados de LinkedIn
+
+Mejoras futuras:
 - Refinar la experiencia mobile
-- Seguir puliendo el header y la navegación
-- Seguir mejorando la presentación visual de los proyectos
+- Mejorar la presentación visual de los proyectos
+- Incorporar nuevos proyectos personales
+- Continuar mejorando la identidad profesional
 
 Importante para futuras modificaciones:
 - Trabajar paso a paso
-- No hacer cambios innecesarios
-- Indicar siempre exactamente si un cambio va en HTML, CSS o JS
-- Mantener consistencia visual y estructura clara
+- "L" significa "Listo"
+- No realizar cambios innecesarios
+- Indicar archivo y número de línea cuando sea posible
+- Mantener consistencia entre ambas versiones
+- Verificar antes de publicar
+- No inventar conocimientos, fechas ni experiencia profesional
+- Actualizar este documento ante cambios relevantes
