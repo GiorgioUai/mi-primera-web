@@ -129,11 +129,21 @@ Decisiones tomadas:
 - Priorizar una estética moderna, clara y profesional
 - Mantener los proyectos y conocimientos actualizados
 
+Validaciones realizadas:
+- Publicación correcta en GitHub Pages
+- Navegación correcta entre español e inglés
+- Carga correcta del logo y del video demostrativo
+- Imagen Open Graph disponible públicamente
+
+Correcciones de consistencia:
+- Unificación de tecnologías, orden e iconos
+- Unificación de la descripción profesional
+- Menú móvil con accesibilidad bilingüe
+- Enlace del portfolio correspondiente al idioma
+
 Pendientes inmediatos:
-- Completar la verificación visual de ambas versiones
-- Realizar commit y push
-- Verificar publicación en GitHub Pages
-- Comprobar navegación entre idiomas
+- Verificar la publicación de las últimas correcciones
+- Verificar visualización móvil
 - Verificar vista previa del portfolio en LinkedIn
 - Incorporar el portfolio a Destacados de LinkedIn
 
